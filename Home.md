@@ -45,3 +45,12 @@ It will work on any version of Windows from XP onwards, that includes:
    - Uses PNG ImageList by Martijn Saly
    - Uses Virtual Treeview by Mike Lischke (and others)
 
+# Disclaimer
+
+The software is provided "as-is" and without warranty of any kind, express, implied or otherwise, including without limitation, any warranty of merchantability or fitness for a particular purpose. In no event shall the initial developer or any other contributor be liable for any special, incidental, indirect or consequential damages of any kind, or any damages whatsoever resulting from loss of use, data or profits, whether or not advised of the possibility of damage, and on any theory of liability, arising out of or in connection with the use or performance of this software.
+
+# Support
+
+[Contact me](http://quickandeasysoftware.net/contact).  
+
+All my software is completely free. If you find this program useful please consider making a donation. This can be done on my [website.](http://quickandeasysoftware.net)
