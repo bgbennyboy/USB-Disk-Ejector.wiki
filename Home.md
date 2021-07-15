@@ -30,7 +30,7 @@ It can eject disks when Windows sometimes cant. If any applications are running 
 
 It is small. Less than 1MB.
 
-It is open source. All source code can be found on my [website](Http://quick.mixnmojo.com).
+It is open source. All source code can be found on my [USB Disk Ejector Website](https://quickandeasysoftware.net/software/usb-disk-ejector).
 
 [[Versions History|history]]
 
