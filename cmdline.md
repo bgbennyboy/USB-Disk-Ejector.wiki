@@ -36,6 +36,9 @@ The following command line options are available:
     Ejects the drive with the specified label. Eg /REMOVLABEL "Work Drive"
     Partial name matching is possible if a wildcard (*) is used. Eg /REMOVELABEL "*BEN" would eject a drive that had Ben in its label (eg Ben's Pen Drive).
 
+- /SHOWEJECT
+    let popup an small Info at the Systray
+
 The command line switches could be used to eject a drive from the command prompt, a bat file, a desktop shortcut or as part of a script or menu.
 
 If you are upgrading from a previous version of USB Disk Eject be aware that some command line switches have been removed:
