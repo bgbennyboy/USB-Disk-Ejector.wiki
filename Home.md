@@ -32,7 +32,7 @@ It is small. Less than 1MB.
 
 It is open source. All source code can be found on my [USB Disk Ejector Website](https://quickandeasysoftware.net/software/usb-disk-ejector).
 
-[[Versions History|history]]
+[[Versions History and Changelog|History-and-Changelog]]
 
 [[Command Line|CommandLine]]  
 
