@@ -5,6 +5,14 @@
 ***
 ![Mainwindow](https://quickandeasysoftware.net/wp/wp-content/uploads/2009/04/1ca2d042_smush_USBDiskEjector.png)
 
+## Using the program
+
+1. Load the program, if you have any removable USB/Firewire drives or memory cards they will be shown in the list.
+2. If you plug in any additional devices while the program is running then the list will automatically update to show them.
+3. Double click on a device to remove it.
+4. Unplug the device from your computer.
+
+
 [[What makes this so useful ?|What makes this so useful ?]] 
 
 [[Command Line|CommandLine]]  
