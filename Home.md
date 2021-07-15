@@ -5,6 +5,18 @@
 ***
 ![Mainwindow](https://quickandeasysoftware.net/wp/wp-content/uploads/2009/04/1ca2d042_smush_USBDiskEjector.png)
 
+### Systemrequirements
+It will work on any version of Windows from XP onwards, that includes:
+- Windows XP
+- Windows Vista
+- Windows 7
+- Windows 8
+- Windows 10
+- Windows Server versions from 2003 onwards are untested by me but have been reported to work.  
+    32 bit and 64 bit versions of all the above 
+- Windows 11 are untested by me but have been reported to work.
+    32 bit and 64 bit versions of all the above 
+
 ## Using the program
 
 1. Load the program, if you have any removable USB/Firewire drives or memory cards they will be shown in the list.
