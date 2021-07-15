@@ -1,6 +1,14 @@
 Changelogs for previous versions:
 
 ***
+### New in version 1.3.0.6
+
+Added: /CFGDIR command line switch 
+- this lets you specify a different location 
+  for the cfg file that stores all the settings. 
+  Normally this file is located in the same 
+  directory as the program but some people wanted 
+  a way to change this.
 
 ### New in version 1.3.0.5
 
