@@ -34,4 +34,4 @@ It is open source. All source code can be found on my [USB Disk Ejector Website]
 
 [[Versions History|history]]
 
-[[Command Line|cmdline]]  
+[[Command Line|CommandLine]]  
