@@ -35,3 +35,5 @@ It is open source. All source code can be found on my [USB Disk Ejector Website]
 [[Versions History|history]]
 
 [[Command Line|CommandLine]]  
+
+[[USB DISK EJECT CONFIGURATION by Starting as Gui|USB_Disk_Eject.cfg]]  
