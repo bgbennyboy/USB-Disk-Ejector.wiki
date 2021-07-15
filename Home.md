@@ -11,6 +11,8 @@
 
 [[USB DISK EJECT CONFIGURATION at starting as Gui|USB_Disk_Eject.cfg]]  
 
+[[Versions History and Changelog|History-and-Changelog]]  
+
 [[Known Limitations n' Bugs|Known Limitations n' Bugs]]
 
 ### Acknowledgements And Thanks
