@@ -14,7 +14,7 @@ It is portable. It can be stored and used on a removable device like a pen drive
 
 It is flexible. There are many features that can be customised such as hotkeys, positioning, notifications and post-eject actions.
 
-It can be run as a command line program. The command line options are very flexible, they can be used to:
+It can be run as a [[command line|CommandLine]] program. The command line options are very flexible, they can be used to:
 
    - Eject the drive that the program is running from.
    - Eject a drive by specifying a drive letter.
