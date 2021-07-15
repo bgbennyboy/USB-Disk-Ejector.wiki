@@ -1,5 +1,6 @@
 # Welcome to the USB-Disk-Ejector wiki!  
-##### By Bgbennyboy [Homepage](Http://quick.mixnmojo.com)
+#### By Bgbennyboy  
+#####[Homepage](Http://quick.mixnmojo.com)
 
 ***
 ![Mainwindow](https://quickandeasysoftware.net/wp/wp-content/uploads/2009/04/1ca2d042_smush_USBDiskEjector.png)
@@ -40,7 +41,7 @@ It is open source. All source code can be found on my [USB Disk Ejector Website]
 
 [[Known Limitations n' Bugs|Known Limitations n' Bugs]]
 
-Acknowledgements And Thanks
+### Acknowledgements And Thanks
 
    - Ejection code is based upon C code by Uwe_Sieber.
    - Ipod icon unknown - please contact me if you are/know the author.
