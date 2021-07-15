@@ -91,31 +91,31 @@ There's been a huge number of changes since the last stable version. Most elemen
        - Control the closure of any programs running from a drive before ejection
        - Search for media cards (in card readers)
        - And much more...
-    Threads - stop very rare issue where device with many partitions or card reader device supporting multiple devices - not all drives were detected
-    Card readers - specify which ones are readers in options - match by various fields
-    Option to hide card readers with no media in
-    Option to set card polling time - default is 5 seconds
-    Option to hide all card readers
-    Option to show drives with multiple partitions as one entry - with different icon to indicate this
-    Option to set max width of form - useful eg if mountpoint in a deeply nested folder
-    Fixed - problem with commandline - if drive letter called as lower case ExtractFilePath - would pass the letter as lower case
-    Fixed - EmumWindows - problem - explorer windows are now closed successfully again
-    Fixed - Ejecting mountpoint from command line - case mattered - even when doing /REMOVETHIS - now looks up the correctly cased mountpoint name
-    Fixed - quotes around params when restarting in mobile mode
-    Fixed - /REMOVELETTER not restarting in mobile mode when attempting to eject self
-    Fixed - EnumWindowAndClose and CloseAppsRunningFrom - now take into account partitions on same drive
-    Fixed - Clearer error codes - shows the code if reason for a failed eject is unknown (and not 0)
-    Threads - stop very rare issue where device with many partitions or card reader device supporting multiple devices - not all drives were detected
-    Card readers - specify which ones are readers in options - match by various fields
-    Option to hide card readers with no media in
-    Option to set card polling time - default is 5 seconds
-    Option to hide all card readers
-    Option to show drives with multiple partitions as one entry - with different icon to indicate this
-    Option to set max width of form - useful eg if mountpoint in a deeply nested folder
-    Fixed - problem with commandline - if drive letter called as lower case ExtractFilePath - would pass the letter as lower case
-    Fixed - EmumWindows - problem - explorer windows are now closed successfully again
-    Fixed - Ejecting mountpoint from command line - case mattered - even when doing /REMOVETHIS - now looks up the correctly cased mountpoint name
-    Fixed - quotes around params when restarting in mobile mode
-    Fixed - /REMOVELETTER not restarting in mobile mode when attempting to eject self
-    Fixed - EnumWindowAndClose and CloseAppsRunningFrom - now take into account partitions on same drive
-    Fixed - Clearer error codes - shows a code if reason for a failed eject is unknown (and not 0)
+   - Threads - stop very rare issue where device with many partitions or card reader device supporting multiple devices - not all drives were detected
+   - Card readers - specify which ones are readers in options - match by various fields
+   - Option to hide card readers with no media in
+   - Option to set card polling time - default is 5 seconds
+   - Option to hide all card readers
+   - Option to show drives with multiple partitions as one entry - with different icon to indicate this
+   - Option to set max width of form - useful eg if mountpoint in a deeply nested folder
+   - Fixed - problem with commandline - if drive letter called as lower case ExtractFilePath - would pass the letter as lower case
+   - Fixed - EmumWindows - problem - explorer windows are now closed successfully again
+   - Fixed - Ejecting mountpoint from command line - case mattered - even when doing /REMOVETHIS - now looks up the correctly cased mountpoint name
+   - Fixed - quotes around params when restarting in mobile mode
+   - Fixed - /REMOVELETTER not restarting in mobile mode when attempting to eject self
+   - Fixed - EnumWindowAndClose and CloseAppsRunningFrom - now take into account partitions on same drive
+   - Fixed - Clearer error codes - shows the code if reason for a failed eject is unknown (and not 0)
+   - Threads - stop very rare issue where device with many partitions or card reader device supporting multiple devices - not all drives were detected
+   - Card readers - specify which ones are readers in options - match by various fields
+   - Option to hide card readers with no media in
+   - Option to set card polling time - default is 5 seconds
+   - Option to hide all card readers
+   - Option to show drives with multiple partitions as one entry - with different icon to indicate this
+   - Option to set max width of form - useful eg if mountpoint in a deeply nested folder
+   - Fixed - problem with commandline - if drive letter called as lower case ExtractFilePath - would pass the letter as lower case
+   - Fixed - EmumWindows - problem - explorer windows are now closed successfully again
+   - Fixed - Ejecting mountpoint from command line - case mattered - even when doing /REMOVETHIS - now looks up the correctly cased mountpoint name
+   - Fixed - quotes around params when restarting in mobile mode
+   - Fixed - /REMOVELETTER not restarting in mobile mode when attempting to eject self
+   - Fixed - EnumWindowAndClose and CloseAppsRunningFrom - now take into account partitions on same drive
+   - Fixed - Clearer error codes - shows a code if reason for a failed eject is unknown (and not 0)
