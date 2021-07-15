@@ -36,7 +36,7 @@ For ejecting card media - such as flash memory cards any internal or external ca
 
 - Double right clicking on a drive opens an explorer window for that disk  
 
-- Drives mounted in a folder like this are also supported.  
+- Drives mounted in a folder [like this](https://lifehacker.com/mount-usb-drives-in-assigned-folders-to-keep-them-strai-373389) are also supported.  
 
 - If your card reader is shown as a drive not a card reader then you can change this. In options go to the Card Readers tab. There you can define a particular drive as a card reader, it will then be treated and shown as a card reader.  
 
