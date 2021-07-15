@@ -1,12 +1,12 @@
-It is quick. Rather than clicking through the "Safely Remove Hardware" dialog you can very quickly remove drives or card media. You can even create shortcuts or hotkeys to eject a drive.
+**It is quick.** Rather than clicking through the "Safely Remove Hardware" dialog you can very quickly remove drives or card media. You can even create shortcuts or hotkeys to eject a drive.
 
-It is simple. The program is designed to be easy to use and its advanced options are hidden so that they dont get in the way.
+**It is simple.** The program is designed to be easy to use and its advanced options are hidden so that they dont get in the way.
 
-It is portable. It can be stored and used on a removable device like a pen drive. It can even eject the disk that it is running from. It doesnt require administrator rights and doesnt need installing.
+**It is portable.** It can be stored and used on a removable device like a pen drive. It can even eject the disk that it is running from. It doesnt require administrator rights and doesnt need installing.
 
-It is flexible. There are many features that can be customised such as hotkeys, positioning, notifications and post-eject actions.
+**It is flexible.** There are many features that can be customised such as hotkeys, positioning, notifications and post-eject actions.
 
-It can be run as a [[command line|CommandLine]] program. The command line options are very flexible, they can be used to:
+**It can be run as a [[command line|CommandLine]] program.** The command line options are very flexible, they can be used to:
 
    - Eject the drive that the program is running from.
    - Eject a drive by specifying a drive letter.
