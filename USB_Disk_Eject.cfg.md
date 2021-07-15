@@ -6,9 +6,9 @@ if you create a USB_Disk_Eject.cfg in the Programm Folder.
 ## USB_Disk_Eject.cfg Example
  ```
 [Preferences]
-ShowWindowsEjectMessage=0
-PreserveWindowLocation=0
-PreserveWindowSize=0
+ShowWindowsEjectMessage=0  # The Systray Bubble Information
+PreserveWindowLocation=0   # The Location of the Program Window
+PreserveWindowSize=0       # there be more explains more downward Benny, could you finished it ?
 AutoResize=1
 StartAppMinimised=0
 CloseToTray=0
