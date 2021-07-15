@@ -14,7 +14,7 @@ It will work on any version of Windows from XP onwards, that includes:
 - Windows 10
 - Windows Server versions from 2003 onwards are untested by me but have been reported to work.  
     32 bit and 64 bit versions of all the above 
-- Windows 11 are untested by me but have been reported to work.
+- Windows 11 are untested by me but have been reported to work.  
     32 bit and 64 bit versions of all the above 
 
 ## Using the program
