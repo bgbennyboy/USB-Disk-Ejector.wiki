@@ -39,3 +39,14 @@ It is open source. All source code can be found on my [USB Disk Ejector Website]
 [[USB DISK EJECT CONFIGURATION at starting as Gui|USB_Disk_Eject.cfg]]  
 
 [[Known Limitations n' Bugs|Known Limitations n' Bugs]]
+
+Acknowledgements And Thanks
+
+   - Ejection code is based upon C code by Uwe_Sieber.
+   - Ipod icon unknown - please contact me if you are/know the author.
+   - Options unit based on code by Sebastián Mayorá
+   - Program and drive icon is from the Snow.E2 set by Sascha Höhne.
+   - Uses the Jedi Code Library and the JEDI Setup and Config Manager API
+   - Uses PNG ImageList by Martijn Saly
+   - Uses Virtual Treeview by Mike Lischke (and others)
+
