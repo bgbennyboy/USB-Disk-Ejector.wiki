@@ -25,15 +25,15 @@ It will work on any version of Windows from XP onwards, that includes:
 4. Unplug the device from your computer.
 
 
-[[What makes this so useful ?|What makes this so useful ?]] 
+- [[What makes this so useful ?|What makes this so useful ?]] 
 
-[[Command Line|CommandLine]]  
+- [[Command Line|CommandLine]]  
 
-[[USB DISK EJECT CONFIGURATION at starting as Gui|USB_Disk_Eject.cfg]]  
+- [[USB DISK EJECT CONFIGURATION at starting as Gui|USB_Disk_Eject.cfg]]  
 
-[[Versions History and Changelog|History-and-Changelog]]  
+- [[Versions History and Changelog|History-and-Changelog]]  
 
-[[Known Limitations n' Bugs|Known Limitations n' Bugs]]
+- [[Known Limitations n' Bugs|Known Limitations n' Bugs]]
 
 ### Acknowledgements And Thanks
 
