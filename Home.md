@@ -37,3 +37,5 @@ It is open source. All source code can be found on my [USB Disk Ejector Website]
 [[Command Line|CommandLine]]  
 
 [[USB DISK EJECT CONFIGURATION at starting as Gui|USB_Disk_Eject.cfg]]  
+
+[[Limitations/Bugs|Limitations-n-Bugs]]
