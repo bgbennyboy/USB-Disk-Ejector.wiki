@@ -39,7 +39,7 @@ The following command line options are available:
 The command line switches could be used to eject a drive from the command prompt, a bat file, a desktop shortcut or as part of a script or menu.
 
 If you are upgrading from a previous version of USB Disk Eject be aware that some command line switches have been removed:
-    /SILENT
-    /SHOWEJECT
-    /CLOSEAPPS
-    /CLOSEAPPSFORCE
+    /SILENT  
+    /SHOWEJECT  
+    /CLOSEAPPS  
+    /CLOSEAPPSFORCE  
