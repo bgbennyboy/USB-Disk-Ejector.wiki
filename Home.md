@@ -38,4 +38,4 @@ It is open source. All source code can be found on my [USB Disk Ejector Website]
 
 [[USB DISK EJECT CONFIGURATION at starting as Gui|USB_Disk_Eject.cfg]]  
 
-[[Known Limitations/Bugs|Known Limitations n\' Bugs]]
+[[Known Limitations n' Bugs|Known Limitations n' Bugs]]
